@@ -53,6 +53,7 @@ public final class HeadlessRunner {
         log.info("Безголовый запуск: сцена {}, тел {}, шагов {}, метод {}",
                 options.scene(), sim.getBodies().size(), steps, sim.getIntegrator().getName());
         long started = System.nanoTime();
+        simulate(sim, steps);
         log.info("Расчет завершен: {} шагов за {} мс", steps, (System.nanoTime() - started) / 1_000_000);
 
         try {
@@ -102,6 +103,16 @@ public final class HeadlessRunner {
             Path file = Path.of(target);
             Files.createDirectories(file.toAbsolutePath().getParent());
             Files.write(file, bytes);
+        }
+    }
+
+    public static void simulate(Simulation sim, long steps) {
+        long every = Math.max(1, steps / 10);
+        for (long i = 1; i <= steps; i++) {
+            sim.step();
+            if (i % every == 0 && i < steps) {
+                log.info("Выполнено {} из {} шагов ({}%)", i, steps, i * 100 / steps);
+            }
         }
     }
 }
