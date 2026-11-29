@@ -73,7 +73,7 @@ public class Main extends Application {
         I18n.setLocale(Locale.forLanguageTag(config.getLanguage()));
         simulation.setSimulationSpeed(config.getSimulationSpeed());
         factory.setTrailMaxPoints(config.getTrailMaxPoints());
-        log.info("Запуск Trajectorium: масштаб {}, шаг {} года", config.getScale(), simulation.getDt());
+        log.info("Запуск {}, сборка {}", AppInfo.describe(), AppInfo.buildAt());
 
         Canvas canvas = new Canvas();
         GraphicsContext gc = canvas.getGraphicsContext2D();
@@ -185,7 +185,7 @@ public class Main extends Application {
 
         Scene scene = new Scene(root, Color.BLACK);
         stage.setScene(scene);
-        stage.setTitle("Trajectorium");
+        stage.setTitle(AppInfo.NAME + " " + AppInfo.version());
         if (config.isWindowRemember()) {
             windowStore.load().ifPresent(state -> WindowSettings.apply(stage, state));
         }

@@ -17,7 +17,8 @@ import java.util.Locale;
 import java.util.Set;
 
 public class Launcher {
-    private static final Set<String> CLI_FLAGS = Set.of("--headless", "--print-config", "--init-config", "--analyze-log");
+    private static final Set<String> CLI_FLAGS = Set.of("--headless", "--print-config", "--init-config", "--analyze-log",
+            "--version");
 
     static void main(String[] args) {
         List<String> list = List.of(args);
@@ -39,6 +40,11 @@ public class Launcher {
         }
         if (list.contains("--init-config")) {
             System.exit(ConfigCli.init(UserDirs.resolve(System.getenv(), System.getProperties()).configFile(), System.out));
+        }
+        if (list.contains("--version")) {
+            out.println(AppInfo.describe());
+            out.println("Built: " + AppInfo.buildAt());
+            System.exit(0);
         }
         if (list.size() == 2 && list.get(0).equals("--analyze-log")) {
             I18n.setLocale(Locale.forLanguageTag(AppConfig.load().getLanguage()));

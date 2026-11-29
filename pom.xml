@@ -6,12 +6,14 @@
 
     <groupId>com.example</groupId>
     <artifactId>trajectorium</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <name>Trajectorium</name>
+    <version>1.0.0</version>
 
     <properties>
         <maven.compiler.release>26</maven.compiler.release>
         <javafx.version>26</javafx.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.build.timestamp.format>yyyy-MM-dd'T'HH:mm:ss'Z'</maven.build.timestamp.format>
     </properties>
 
     <dependencies>
@@ -54,11 +56,28 @@
     </dependencies>
 
     <build>
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>true</filtering>
+                <includes><include>app.properties</include></includes>
+            </resource>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>false</filtering>
+                <excludes><exclude>app.properties</exclude></excludes>
+            </resource>
+        </resources>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.2.5</version>
+                <configuration>
+                    <systemPropertyVariables>
+                        <expected.app.version>${project.version}</expected.app.version>
+                    </systemPropertyVariables>
+                </configuration>
             </plugin>
 
             <plugin>
