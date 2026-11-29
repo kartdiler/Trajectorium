@@ -38,29 +38,36 @@ jobs:
           cache: maven
 
       - name: Тег должен совпадать с версией в pom.xml
-        shell: bash
-        run: |
-          POM_VERSION=$(mvn -q -DforceStdout help:evaluate -Dexpression=project.version)
-          if [ "v$POM_VERSION" != "$GITHUB_REF_NAME" ]; then
-            echo "Тег $GITHUB_REF_NAME не совпадает с версией $POM_VERSION"
-            exit 1
-          fi
-
-      - name: Сборка (jar и переносимая папка)
-        shell: pwsh
-        run: ./scripts/package-windows.ps1 -Type app-image -SkipTests
-
-      - name: Проверка собранного jar
         shell: pwsh
         run: |
-          $jar = (Get-ChildItem target/trajectorium-*-all.jar).FullName
+          [xml]$pom = Get-Content pom.xml -Encoding UTF8
+          $version = "$($pom.project.version)".Trim()
+          if ("v$version" -ne $env:GITHUB_REF_NAME) {
+            throw "Тег $env:GITHUB_REF_NAME не совпадает с версией $version в pom.xml"
+          }
+
+      - name: Установить Inno Setup
+        shell: pwsh
+        run: choco install innosetup --no-progress -y
+
+      - name: Сборка (jar, переносимая папка, установщик)
+        shell: pwsh
+        run: ./scripts/package-windows.ps1 -Installer -SkipTests
+
+      - name: Проверка jar
+        shell: pwsh
+        run: |
+          $jar = (Get-ChildItem target/dist/trajectorium-*-all.jar).FullName
           java -jar $jar --version
           java -jar $jar --headless --scene=preset:binary-star --steps=10 --format=csv --out=target/smoke.csv
           if (-not (Test-Path target/smoke.csv)) { throw "Проверка jar не прошла" }
 
+      - name: Проверка установщика
+        shell: pwsh
+        run: ./scripts/smoke-test-installer.ps1 -Setup (Get-ChildItem target/dist/Trajectorium-Setup-*.exe).FullName
+
       - uses: softprops/action-gh-release@v2
         with:
           generate_release_notes: true
-          files: |
-            target/dist/*.zip
-            target/trajectorium-*-all.jar
+          prerelease: ${{ contains(github.ref_name, '-') }}
+          files: target/dist/*

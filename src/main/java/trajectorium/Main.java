@@ -186,6 +186,7 @@ public class Main extends Application {
         Scene scene = new Scene(root, Color.BLACK);
         stage.setScene(scene);
         stage.setTitle(AppInfo.NAME + " " + AppInfo.version());
+        stage.setMaximized(true);
         if (config.isWindowRemember()) {
             windowStore.load().ifPresent(state -> WindowSettings.apply(stage, state));
         }
