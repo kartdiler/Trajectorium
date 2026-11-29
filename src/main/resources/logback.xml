@@ -8,9 +8,9 @@
     </appender>
 
     <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
-        <file>${TRAJECTORIUM_HOME:-.}/logs/trajectorium.log</file>
+        <file>${trajectorium.home:-${TRAJECTORIUM_HOME:-${user.home}/.trajectorium}}/logs/trajectorium.log</file>
         <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
-            <fileNamePattern>${TRAJECTORIUM_HOME:-.}/logs/trajectorium.%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+            <fileNamePattern>${trajectorium.home:-${TRAJECTORIUM_HOME:-${user.home}/.trajectorium}}/logs/trajectorium.%d{yyyy-MM-dd}.%i.log</fileNamePattern>
             <maxFileSize>5MB</maxFileSize>
             <maxHistory>7</maxHistory>
         </rollingPolicy>

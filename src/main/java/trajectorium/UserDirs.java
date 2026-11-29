@@ -24,4 +24,8 @@ public record UserDirs(Path base) {
     public Path windowFile() {
         return base.resolve("window.json");
     }
+
+    public Path logsDir() {
+        return base.resolve("logs");
+    }
 }

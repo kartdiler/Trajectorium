@@ -9,6 +9,7 @@ import javafx.stage.FileChooser;
 import javafx.stage.Window;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import trajectorium.UserDirs;
 import trajectorium.i18n.I18n;
 import trajectorium.text.LogAnalyzer;
 import trajectorium.text.LogSummary;
@@ -20,7 +21,7 @@ import java.io.IOException;
 public class LogAnalysisController {
     private static final Logger log = LoggerFactory.getLogger(LogAnalysisController.class);
 
-    private File lastDirectory = new File("logs");
+    private File lastDirectory = UserDirs.resolve(System.getenv(), System.getProperties()).logsDir().toFile();
 
     public void show(Window owner) {
         FileChooser chooser = new FileChooser();
