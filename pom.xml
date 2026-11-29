@@ -7,7 +7,7 @@
     <groupId>com.example</groupId>
     <artifactId>trajectorium</artifactId>
     <name>Trajectorium</name>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 
     <properties>
         <maven.compiler.release>26</maven.compiler.release>
