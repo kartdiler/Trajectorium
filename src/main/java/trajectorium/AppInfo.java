@@ -15,7 +15,7 @@ public final class AppInfo {
         return clean(PROPS.getProperty("app.version"));
     }
 
-    public static String buildAt() {
+    public static String builtAt() {
         String raw = PROPS.getProperty("app.built");
         return (raw == null || raw.isBlank() || raw.contains("${")) ? "-" : raw.trim();
     }

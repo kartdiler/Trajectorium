@@ -43,7 +43,7 @@ public class Launcher {
         }
         if (list.contains("--version")) {
             out.println(AppInfo.describe());
-            out.println("Built: " + AppInfo.buildAt());
+            out.println("Built: " + AppInfo.builtAt());
             System.exit(0);
         }
         if (list.size() == 2 && list.get(0).equals("--analyze-log")) {

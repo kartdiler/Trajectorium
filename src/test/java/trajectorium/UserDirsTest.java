@@ -32,4 +32,10 @@ public class UserDirsTest {
         assertEquals(Path.of("/opt/b"),
                 UserDirs.resolve(Map.of("TRAJECTORIUM_HOME", " /opt/b "), new Properties()).base());
     }
+
+    @Test
+    void logsFolderLiesInsideTheBaseFolder() {
+        UserDirs dirs = UserDirs.resolve(Map.of("TRAJECTORIUM_HOME", "/opt/a"), new Properties());
+        assertEquals(Path.of("/opt/a", "logs"), dirs.logsDir());
+    }
 }

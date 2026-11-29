@@ -98,7 +98,7 @@ public class ConfigLoaderTest {
         Path user = dir.resolve("config.properties");
         Files.writeString(user, "view.scale=150\nview.skale=999\nprofile=demo\n");
 
-        ConfigLoader.Loaded loaded = load(List.of("--zoom=3", "hello", "--print-config"), Map.of(), user, Map.of());
+        ConfigLoader.Loaded loaded = load(List.of("--zoom=3", "hello", "--print-config", "--version"), Map.of(), user, Map.of());
 
         assertEquals("150", scale(loaded));
         assertNull(loaded.properties().getProperty("view.skale"));
@@ -108,6 +108,7 @@ public class ConfigLoaderTest {
         assertTrue(warnings.contains("--zoom"), warnings);
         assertTrue(warnings.contains("hello"), warnings);
         assertFalse(warnings.contains("--print-config"), warnings);
+        assertFalse(warnings.contains("--version"), warnings);
     }
 
     @Test

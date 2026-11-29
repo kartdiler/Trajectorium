@@ -73,7 +73,7 @@ public class Main extends Application {
         I18n.setLocale(Locale.forLanguageTag(config.getLanguage()));
         simulation.setSimulationSpeed(config.getSimulationSpeed());
         factory.setTrailMaxPoints(config.getTrailMaxPoints());
-        log.info("Запуск {}, сборка {}", AppInfo.describe(), AppInfo.buildAt());
+        log.info("Запуск {}, сборка {}", AppInfo.describe(), AppInfo.builtAt());
 
         Canvas canvas = new Canvas();
         GraphicsContext gc = canvas.getGraphicsContext2D();
