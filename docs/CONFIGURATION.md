@@ -30,7 +30,6 @@
 | `app.language` | текст | ru | `ru`, `en` | `TRAJECTORIUM_APP_LANGUAGE` | язык интерфейса |
 | `ui.diagnostics` | логическое | false | `true`, `false` | `TRAJECTORIUM_UI_DIAGNOSTICS` | показывать кнопку анализа журнала |
 | `window.remember` | логическое | true | `true`, `false` | `TRAJECTORIUM_WINDOW_REMEMBER` | запоминать размер и положение окна |
-| `language.remember` | логическое | true | `true`, `false` | `TRAJECTORIUM_LANGUAGE_REMEMBER` | сохранять выбранный в окне язык в файл настроек |
 
 Шаг `simulation.stepDays` влияет на точность: чем меньше шаг, тем точнее расчёт и тем медленнее он идёт.
 

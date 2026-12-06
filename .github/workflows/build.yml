@@ -16,7 +16,7 @@ jobs:
           distribution: temurin
           java-version: "26"
           cache: maven
-      - run: mvn -B verify
+      - run: mvn -B verify javadoc:javadoc
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -52,7 +52,7 @@ jobs:
 
       - name: Сборка (jar, переносимая папка, установщик)
         shell: pwsh
-        run: ./scripts/package-windows.ps1 -Installer -SkipTests
+        run: ./scripts/package-windows.ps1 -Installer -SkipTests -Javadoc
 
       - name: Проверка jar
         shell: pwsh

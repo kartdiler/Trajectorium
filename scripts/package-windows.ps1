@@ -1,6 +1,7 @@
 ﻿param(
     [switch]$Installer,
-    [switch]$SkipTests
+    [switch]$SkipTests,
+    [switch]$Javadoc
 )
 $ErrorActionPreference = "Stop"
 
@@ -86,6 +87,13 @@ New-Item -ItemType Directory -Path $dist | Out-Null
 Compress-Archive -Path "$work\dest\Trajectorium" -DestinationPath "$dist\Trajectorium-$version-windows.zip" -Force
 Copy-Item $jar $dist
 if ($Installer) { Copy-Item "$work\out\*.exe" $dist }
+
+if ($Javadoc) {
+    mvn -B -q javadoc:javadoc
+    if ($LASTEXITCODE -ne 0) { throw "Не удалось собрать документацию API" }
+    $api = (Get-ChildItem (Join-Path $root "target") -Recurse -Directory -Filter apidocs | Select-Object -First 1).FullName
+    Compress-Archive -Path "$api\*" -DestinationPath "$dist\Trajectorium-$version-javadoc.zip" -Force
+}
 
 Get-ChildItem $dist -File | Where-Object { $_.Name -ne "SHA256SUMS.txt" } | ForEach-Object {
     "{0}  {1}" -f (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower(), $_.Name

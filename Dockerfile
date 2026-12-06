@@ -9,6 +9,8 @@ COPY src ./src
 RUN mvn -B -q -DskipTests package && mvn -B -q dependency:copy-dependencies -DincludeScope=runtime -DoutputDirectory=target/lib
 
 FROM build AS test
+COPY README.md CHANGELOG.md CONTRIBUTING.md LICENSE THIRD-PARTY-NOTICES.md ./
+COPY docs ./docs
 RUN mvn -B test
 
 FROM eclipse-temurin:${JAVA_VERSION}-jre AS runtime
