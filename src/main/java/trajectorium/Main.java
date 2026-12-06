@@ -24,6 +24,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Optional;
 
+/** Окно приложения: холст, панели и главный цикл анимации. */
 public class Main extends Application {
     public static void main() {
         launch();

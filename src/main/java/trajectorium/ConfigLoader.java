@@ -11,6 +11,7 @@ import java.util.*;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+/** Собирает настройки из слоёв: файлы, профиль, окружение, аргументы. */
 public final class ConfigLoader {
     private ConfigLoader() {}
 

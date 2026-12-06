@@ -1,5 +1,6 @@
 package trajectorium.report;
 
+/** Класс тела по массе: звезда, планета-гигант, планета, малое тело. */
 public enum MassClass {
     STAR(0.08, "class.star"),
     GIANT(1e-5, "class.giant"),

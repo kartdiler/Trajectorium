@@ -21,6 +21,7 @@ import java.time.LocalDateTime;
 import java.util.function.Supplier;
 import java.util.List;
 
+/** Экспорт отчётов и печать. */
 public class ReportFileController {
     private static final Logger log = LoggerFactory.getLogger(ReportFileController.class);
 

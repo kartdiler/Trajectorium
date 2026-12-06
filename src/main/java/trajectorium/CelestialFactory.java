@@ -2,6 +2,7 @@ package trajectorium;
 
 import javafx.scene.paint.Color;
 
+/** Создаёт тела: звёзды, спутники на круговых орбитах, произвольные тела. */
 public class CelestialFactory {
     public static final double G = 4 * Math.pow(Math.PI, 2);
 

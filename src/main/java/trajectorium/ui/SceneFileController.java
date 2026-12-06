@@ -22,6 +22,7 @@ import java.io.PrintWriter;
 import java.io.StringWriter;
 import java.util.List;
 
+/** Диалоги сохранения и открытия сцен, пресеты. */
 public class SceneFileController {
     public record Preset(String titleKey, String resource) {}
 

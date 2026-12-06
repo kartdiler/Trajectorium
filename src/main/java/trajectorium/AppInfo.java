@@ -4,6 +4,7 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.Properties;
 
+/** Название, версия и время сборки программы. */
 public final class AppInfo {
     private AppInfo() {}
 

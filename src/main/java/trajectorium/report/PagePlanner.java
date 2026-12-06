@@ -5,6 +5,7 @@ import trajectorium.Check;
 import java.util.ArrayList;
 import java.util.List;
 
+/** Подбирает шрифт и делит отчёт на страницы печати. */
 public final class PagePlanner {
     private PagePlanner() {}
 

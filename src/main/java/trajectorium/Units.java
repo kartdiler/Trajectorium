@@ -1,5 +1,6 @@
 package trajectorium;
 
+/** Единицы измерения и переводные коэффициенты. */
 public class Units {
     private Units() {}
 

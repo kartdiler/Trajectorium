@@ -9,6 +9,7 @@ import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.*;
 
+/** Проверенные значения настроек приложения. */
 public class AppConfig {
     private static final Logger log = LoggerFactory.getLogger(AppConfig.class);
 

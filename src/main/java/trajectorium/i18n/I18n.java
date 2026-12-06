@@ -6,6 +6,7 @@ import org.slf4j.LoggerFactory;
 import java.util.*;
 import java.util.concurrent.CopyOnWriteArrayList;
 
+/** Тексты интерфейса, текущий язык и оповещение о смене языка. */
 public final class I18n {
     public static final Locale RU = Locale.forLanguageTag("ru");
     public static final Locale EN = Locale.ENGLISH;

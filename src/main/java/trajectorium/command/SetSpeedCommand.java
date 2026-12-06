@@ -2,6 +2,7 @@ package trajectorium.command;
 
 import trajectorium.Simulation;
 
+/** Смена скорости симуляции. */
 public class SetSpeedCommand implements Command {
     private final Simulation sim;
     private final double speed;

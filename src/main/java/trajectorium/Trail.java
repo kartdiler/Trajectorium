@@ -3,6 +3,7 @@ package trajectorium;
 import java.util.ArrayDeque;
 import java.util.Deque;
 
+/** След тела: последние положения для отрисовки. */
 public class Trail {
     private final Deque<double[]> points = new ArrayDeque<double[]>();
     private int maxPoints;

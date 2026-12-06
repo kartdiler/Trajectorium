@@ -1,5 +1,6 @@
 package trajectorium.ui;
 
+/** Масштаб и сдвиг вида, перевод координат. */
 public class Camera {
     public static final double MIN_SCALE = 2;
     public static final double MAX_SCALE = 20000;

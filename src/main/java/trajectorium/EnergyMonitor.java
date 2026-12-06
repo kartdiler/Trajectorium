@@ -4,6 +4,7 @@ import java.util.ArrayDeque;
 import java.util.Deque;
 import java.util.List;
 
+/** Следит за полной энергией системы по ходу симуляции. */
 public class EnergyMonitor implements SimulationListener {
     private final Deque<double[]> history = new ArrayDeque<double[]>();
     private final int maxPoints;

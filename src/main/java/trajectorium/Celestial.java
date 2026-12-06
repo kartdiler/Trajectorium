@@ -4,6 +4,7 @@ import javafx.scene.paint.Color;
 
 import java.util.List;
 
+/** Небесное тело: масса, положение и состояние метода Верле. */
 public class Celestial {
     private double mass;
     private String name;

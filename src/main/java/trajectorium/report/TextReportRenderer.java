@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 
+/** Отчёт в виде текстовых таблиц. */
 public class TextReportRenderer implements ReportRenderer {
     private static final int MAX_COLUMN_WIDTH = 24;
 

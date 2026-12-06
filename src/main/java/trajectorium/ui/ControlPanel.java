@@ -12,6 +12,7 @@ import trajectorium.i18n.I18n;
 
 import java.util.List;
 
+/** Панель управления: кнопки, слайдер, список методов, меню, язык. */
 public class ControlPanel extends VBox {
     private static final String WHITE_TEXT = "-fx-text-fill: white";
 

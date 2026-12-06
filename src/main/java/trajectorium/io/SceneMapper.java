@@ -6,6 +6,7 @@ import trajectorium.*;
 import java.util.ArrayList;
 import java.util.List;
 
+/** Перевод между живой симуляцией и данными файла. */
 public final class SceneMapper {
     private SceneMapper() {}
 

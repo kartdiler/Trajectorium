@@ -1,5 +1,6 @@
 package trajectorium.ui;
 
+/** Перевод длины стрелки при добавлении тела в скорость. */
 public class DragVelocity {
     private DragVelocity() {}
 

@@ -5,6 +5,7 @@ import trajectorium.Simulation;
 
 import java.util.function.Supplier;
 
+/** Добавление тела (при повторе возвращает то же тело). */
 public class AddBodyCommand implements Command {
     private final Simulation sim;
     private final Supplier<Celestial> creator;

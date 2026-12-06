@@ -5,6 +5,7 @@ import java.awt.image.BufferedImage;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 
+/** Кодирует пиксели в PNG. */
 public final class PngEncoder {
     private PngEncoder() {}
 

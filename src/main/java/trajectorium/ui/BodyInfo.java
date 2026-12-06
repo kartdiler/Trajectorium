@@ -4,6 +4,7 @@ import trajectorium.Celestial;
 import trajectorium.Simulation;
 import trajectorium.Units;
 
+/** Величины выбранного тела для панели. */
 public record BodyInfo(String name, double mass, double x, double y,
                        double speedAuYear, double speedKmS, String refName,
                        double refDistance) {

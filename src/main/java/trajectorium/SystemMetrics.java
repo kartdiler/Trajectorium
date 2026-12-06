@@ -2,6 +2,7 @@ package trajectorium;
 
 import java.util.List;
 
+/** Суммарные величины системы: энергия, момент импульса, центр масс. */
 public class SystemMetrics {
     private SystemMetrics() {}
 

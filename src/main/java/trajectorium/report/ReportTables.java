@@ -11,6 +11,7 @@ import java.util.Locale;
 import java.util.Set;
 import java.util.function.Function;
 
+/** Колонки и строки сводки, общие для всех форматов. */
 public final class ReportTables {
     private ReportTables() {}
 

@@ -10,6 +10,7 @@ import java.util.*;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+/** Разбор журнала регулярными выражениями. */
 public final class LogAnalyzer {
     private LogAnalyzer() {}
 

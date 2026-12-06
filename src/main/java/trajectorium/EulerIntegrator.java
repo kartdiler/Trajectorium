@@ -2,6 +2,7 @@ package trajectorium;
 
 import java.util.List;
 
+/** Явный метод Эйлера: прост, но добавляет энергию; нужен для сравнения. */
 public class EulerIntegrator implements Integrator {
     @Override
     public void step(List<Celestial> bodies, double dt) {

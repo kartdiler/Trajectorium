@@ -6,6 +6,7 @@ import org.slf4j.LoggerFactory;
 import java.util.ArrayDeque;
 import java.util.Deque;
 
+/** История команд для отмены и повтора. */
 public class CommandHistory {
     private static final Logger log = LoggerFactory.getLogger(CommandHistory.class);
 

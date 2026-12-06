@@ -12,6 +12,7 @@ import java.io.InputStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
+/** Чтение и запись файлов сцен в формате JSON. */
 public final class SceneStorage {
     private static final long MAX_FILE_BYTES = 5L * 1024 * 1024;
     private static final ObjectMapper MAPPER = new ObjectMapper()

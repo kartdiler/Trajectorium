@@ -6,6 +6,7 @@ import trajectorium.i18n.I18n;
 import java.util.List;
 import java.util.regex.Pattern;
 
+/** Проверка данных сцены: версия, диапазоны, цвет, перекрытия. */
 public final class SceneValidator {
     public static final int MAX_BODIES = 500;
     public static final double MAX_ABS = Limits.MAX_ABS;

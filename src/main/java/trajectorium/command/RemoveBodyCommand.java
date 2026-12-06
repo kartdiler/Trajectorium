@@ -3,6 +3,7 @@ package trajectorium.command;
 import trajectorium.Celestial;
 import trajectorium.Simulation;
 
+/** Удаление тела.*/
 public class RemoveBodyCommand implements Command {
     private final Simulation sim;
     private final Celestial body;

@@ -2,6 +2,7 @@ package trajectorium.command;
 
 import trajectorium.Simulation;
 
+/** Пауза и продолжение симуляции. */
 public class SetRunningCommand implements Command {
     private final Simulation sim;
     private final boolean running;

@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-## [1.0.2] - 2026-11-30
+## [1.0.0] - 2026-12-06
 
 Первая версия.
 
@@ -21,5 +21,5 @@
 - Поставка: исполняемый jar, установщик Inno Setup, переносимая версия, сборка выпуска по тегу в GitHub Actions.
 - Документация: руководство пользователя, описание конфигурации и архитектуры, словарь, справочник API.
 
-[Unreleased]: https://github.com/kartdiler/Trajectorium/compare/v1.0.2...HEAD
-[1.0.2]: https://github.com/kartdiler/Trajectorium/releases/tag/v1.0.2
+[Unreleased]: https://github.com/kartdiler/Trajectorium/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/kartdiler/Trajectorium/releases/tag/v1.0.0

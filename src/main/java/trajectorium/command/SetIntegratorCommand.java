@@ -3,6 +3,7 @@ package trajectorium.command;
 import trajectorium.Integrator;
 import trajectorium.Simulation;
 
+/** Смена метода интегрирования. */
 public class SetIntegratorCommand implements Command {
     private final Simulation sim;
     private final Integrator integrator;

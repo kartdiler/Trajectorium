@@ -19,6 +19,7 @@ import java.util.Optional;
 import java.util.OptionalDouble;
 import java.util.function.DoubleFunction;
 
+/** Диалог нового тела с проверкой ввода. */
 public final class NewBodyDialog {
     private NewBodyDialog() {}
 

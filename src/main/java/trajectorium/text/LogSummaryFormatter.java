@@ -5,6 +5,7 @@ import trajectorium.i18n.I18n;
 import java.util.Comparator;
 import java.util.Map;
 
+/** Текст сводки по журналу на языке интерфейса. */
 public final class LogSummaryFormatter {
     private LogSummaryFormatter() {}
 

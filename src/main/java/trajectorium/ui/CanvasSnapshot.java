@@ -9,6 +9,7 @@ import trajectorium.report.PngEncoder;
 
 import java.io.IOException;
 
+/** Снимок холста в PNG. */
 public final class CanvasSnapshot {
     private static final Logger log = LoggerFactory.getLogger(CanvasSnapshot.class);
 

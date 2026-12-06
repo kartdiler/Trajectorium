@@ -3,6 +3,7 @@ package trajectorium.report;
 import java.util.ArrayList;
 import java.util.List;
 
+/** Таблица из символов с выравниванием колонок. */
 public final class TextTable {
     private TextTable() {}
 

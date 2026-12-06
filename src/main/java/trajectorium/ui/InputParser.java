@@ -3,6 +3,7 @@ package trajectorium.ui;
 import java.util.OptionalDouble;
 import java.util.regex.Pattern;
 
+/** Проверка имени и чисел, введённых пользователем. */
 public final class InputParser {
     private InputParser() {}
 

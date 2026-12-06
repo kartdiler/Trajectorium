@@ -6,6 +6,7 @@ import java.util.*;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+/** Параметры расчёта без окна и их проверка. */
 public record HeadlessOptions(String scene, Long steps, Double years, Format format, String out) {
     public enum Format {
         TXT, CSV, XLSX, DOCX, SCENE;

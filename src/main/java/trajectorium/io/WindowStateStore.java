@@ -11,6 +11,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Optional;
 
+/** Сохранение состояния окна между запусками. */
 public final class WindowStateStore {
     private static final Logger log = LoggerFactory.getLogger(WindowStateStore.class);
     private static final ObjectMapper MAPPER = new ObjectMapper()

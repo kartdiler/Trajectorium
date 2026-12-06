@@ -1,5 +1,6 @@
 package trajectorium;
 
+/** Предельные значения координат, скоростей, масс и имён. */
 public final class Limits {
     private Limits() {}
 

@@ -10,6 +10,7 @@ import java.util.OptionalDouble;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+/** Разбор величин с единицами: «5 Mearth», «29,8 км/с». */
 public final class QuantityParser {
     private QuantityParser() {}
 

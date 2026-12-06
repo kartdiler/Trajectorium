@@ -2,6 +2,7 @@ package trajectorium.command;
 
 import trajectorium.Simulation;
 
+/** Очистка сцены; не отменяется. */
 public class ResetCommand implements Command {
     private final Simulation sim;
 

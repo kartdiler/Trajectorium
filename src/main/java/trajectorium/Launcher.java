@@ -16,6 +16,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 
+/** Точка входа: окно, расчёт без окна и служебные команды. */
 public class Launcher {
     private static final Set<String> CLI_FLAGS = Set.of("--headless", "--print-config", "--init-config", "--analyze-log",
             "--version");

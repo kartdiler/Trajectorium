@@ -8,6 +8,7 @@ import java.util.function.Consumer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+/** Симуляция: набор тел, шаг, скорость, столкновения и оповещение подписчиков. */
 public class Simulation {
     private static final Logger log = LoggerFactory.getLogger(Simulation.class);
 

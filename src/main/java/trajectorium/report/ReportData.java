@@ -3,6 +3,7 @@ package trajectorium.report;
 import java.time.LocalDateTime;
 import java.util.List;
 
+/** Готовые данные отчёта: таблица тел, сводка, распределение по классам. */
 public record ReportData(LocalDateTime generatedAt, String integrator, double timeYears,
                          List<BodyRow> bodies, Summary summary, List<ClassStat> classes) {
     public record BodyRow(String name, MassClass massClass, double mass, double x, double y,

@@ -4,6 +4,7 @@ import java.nio.file.Path;
 import java.util.Map;
 import java.util.Properties;
 
+/** Папка пользовательских файлов: настройки, состояние окна, журналы. */
 public record UserDirs(Path base) {
     public static UserDirs resolve(Map<String, String> env, Properties system) {
         String override = system.getProperty("trajectorium.home");

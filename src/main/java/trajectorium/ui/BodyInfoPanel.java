@@ -11,6 +11,7 @@ import trajectorium.command.CommandHistory;
 import trajectorium.command.RemoveBodyCommand;
 import trajectorium.i18n.I18n;
 
+/** Панель параметров выбранного тела. */
 public class BodyInfoPanel extends VBox {
     private final Simulation sim;
     private final Label title = new Label();

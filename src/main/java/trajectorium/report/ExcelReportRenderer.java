@@ -17,6 +17,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+/** Отчёт в формате Excel (.xlsx). */
 public class ExcelReportRenderer implements ReportRenderer {
     @Override
     public String extension() {

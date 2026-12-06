@@ -20,6 +20,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 
+/** Отчёт в формате Word (.docx) со снимком сцены. */
 public class WordReportRenderer implements ReportRenderer {
     private static final String HEADER_FILL = "D9D9D9";
     private static final String BORDER_COLOR = "808080";

@@ -2,6 +2,7 @@ package trajectorium;
 
 import java.util.List;
 
+/** Метод Верле: второй порядок точности, энергия колеблется около постоянного значения. */
 public class VerletIntegrator implements Integrator{
     @Override
     public void step(List<Celestial> bodies, double dt) {

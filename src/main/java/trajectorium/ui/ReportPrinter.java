@@ -16,6 +16,7 @@ import trajectorium.report.PagePlanner;
 
 import java.util.List;
 
+/** Печать построчного текста на принтер с разбиением на страницы. */
 public final class ReportPrinter {
     private ReportPrinter() {}
 

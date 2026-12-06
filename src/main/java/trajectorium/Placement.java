@@ -3,6 +3,7 @@ package trajectorium;
 import java.util.List;
 import java.util.Optional;
 
+/** Проверка, что новое тело не пересекается с существующими. */
 public final class Placement {
     private Placement() {}
 

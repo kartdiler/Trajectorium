@@ -5,6 +5,7 @@ import trajectorium.Simulation;
 import trajectorium.io.SceneData;
 import trajectorium.io.SceneMapper;
 
+/** Загрузка сцены с возможностью отмены. */
 public class LoadSceneCommand implements Command {
     private final Simulation sim;
     private final CelestialFactory factory;

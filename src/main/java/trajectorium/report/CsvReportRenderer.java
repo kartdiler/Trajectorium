@@ -5,6 +5,7 @@ import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.List;
 
+/** Таблица тел в формате CSV для обработки программами. */
 public class CsvReportRenderer implements ReportRenderer {
     static final List<String> HEADER = List.of("name", "class", "mass_msun", "x_au", "y_au",
             "vx_au_yr", "vy_au_yr", "speed_au_yr", "speed_km_s", "radius_px", "color");

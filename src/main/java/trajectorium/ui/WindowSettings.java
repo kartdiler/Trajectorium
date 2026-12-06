@@ -4,6 +4,7 @@ import javafx.stage.Screen;
 import javafx.stage.Stage;
 import trajectorium.io.WindowState;
 
+/** Применение сохранённого состояния к окну. */
 public final class WindowSettings {
     private WindowSettings() {}
 

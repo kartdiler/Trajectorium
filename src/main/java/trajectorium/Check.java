@@ -1,5 +1,6 @@
 package trajectorium;
 
+/** Проверки параметров методов с понятными сообщениями об ошибках. */
 public class Check {
     private Check() {}
 

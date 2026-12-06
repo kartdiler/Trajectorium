@@ -6,6 +6,7 @@ import java.io.IOException;
 import java.io.PrintStream;
 import java.nio.file.Path;
 
+/** Анализ журнала из командной строки. */
 public final class LogCli {
     private LogCli() {}
 

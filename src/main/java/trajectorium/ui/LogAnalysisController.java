@@ -18,6 +18,7 @@ import trajectorium.text.LogSummaryFormatter;
 import java.io.File;
 import java.io.IOException;
 
+/** Диалог анализа журнала. */
 public class LogAnalysisController {
     private static final Logger log = LoggerFactory.getLogger(LogAnalysisController.class);
 

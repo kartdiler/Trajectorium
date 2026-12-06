@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Properties;
 
+/** Служебные команды настроек: вывод итоговых значений и создание шаблона. */
 public final class ConfigCli {
     private ConfigCli() {}
 
