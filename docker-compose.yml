@@ -28,6 +28,6 @@ services:
     environment:
       TRAJECTORIUM_HOME: /data
     entrypoint: ["java", "-Djava.awt.headless=true", "-cp", "app.jar:lib/*", "trajectorium.Launcher"]
-    command: ["--analuze-log", "/data/logs/trajectorium.log"]
+    command: ["--analyze-log", "/data/logs/trajectorium.log"]
     volumes:
       - ./data:/data
